@@ -18,6 +18,7 @@ store = {
       },
     },
   },
+  spotImgs: {},
   reviews: {
     Spot: { /* response will include this if grabbing a single review */
       [reviewId]: {
